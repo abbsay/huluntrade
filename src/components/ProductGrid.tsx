@@ -127,7 +127,7 @@ export default function ProductGrid({ currentLang = 'en' }: { currentLang?: stri
           viewport={{ once: true, margin: '-50px' }}
         >
           <div className="inline-block relative">
-            <h2 className="text-3xl md:text-5xl font-extrabold text-chocolate drop-shadow-md tracking-tight px-8 py-3 bg-white rounded-full shadow-lg border-2 border-mocha/10">
+            <h2 className="text-3xl md:text-5xl font-extrabold text-choco drop-shadow-md tracking-tight px-8 py-3 bg-white rounded-full shadow-lg border-2 border-mocha/10">
               {t('home.featured_products', 'Featured Products')}
             </h2>
             <span className="absolute top-1/2 -left-3 w-6 h-6 bg-yellow-400 rounded-full -translate-y-1/2 border-2 border-white shadow-sm z-[-1]"></span>
@@ -224,7 +224,7 @@ export default function ProductGrid({ currentLang = 'en' }: { currentLang?: stri
           >
             <a
               href={translatePath('/products')}
-              className="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white bg-choco text-cream rounded-full shadow-lg hover:bg-mocha hover:shadow-mocha/30 jelly-highlight transition-colors duration-300"
+              className="inline-flex items-center justify-center px-8 py-4 text-base font-bold bg-choco text-cream rounded-full shadow-lg hover:bg-mocha hover:shadow-mocha/30 transition-colors duration-300"
             >
               {t('home.view_all', 'View All Candies')}
               <svg className="w-5 h-5 ms-2 rtl:-scale-x-100" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>

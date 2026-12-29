@@ -18,9 +18,10 @@ function switchLocaleUrl(targetLang: string) {
     rawPath = '/' + segments.slice(1).join('/');
     if (rawPath === '') rawPath = '/';
   }
+  const ensureTrailingSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);
   const targetUrl = targetLang === 'en'
-    ? rawPath
-    : (rawPath === '/' ? `/${targetLang}` : `/${targetLang}${rawPath}`);
+    ? ensureTrailingSlash(rawPath)
+    : (rawPath === '/' ? `/${targetLang}/` : `/${targetLang}${ensureTrailingSlash(rawPath)}`);
 
   window.location.href = targetUrl;
 }

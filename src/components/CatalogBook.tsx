@@ -29,8 +29,124 @@ interface CategoryGroup {
   items: Product[];
 }
 
+const CATALOG_COPY = {
+  en: {
+    filter: 'Filter:',
+    allItems: (n: number) => `All ${n} Items`,
+    catShort: { marshmallow: 'Marshmallow', jelly: 'Jelly', hard_candy: 'Lollipops' },
+    searchPlaceholder: 'Quick SKU or keyword filter...',
+    printPdf: 'Print PDF',
+    printTitle: 'Print or Save PDF',
+    manifestBadge: '2026 Official Line Sheet & Export Manifest',
+    heading: 'Hulun Sweets Product Catalog List',
+    subheading:
+      'Complete factory-direct confectionery line sheet. Detailed specifications, net weights, packaging formats, Halal certifications, and container shipping parameters.',
+    originLabel: 'Factory Origin',
+    originValue: 'Yiwu, Zhejiang, China',
+    standardsLabel: 'Standards',
+    skusAvailable: 'SKUs Available',
+    netWeight: 'Net Weight',
+    packaging: 'Packaging',
+    halalBadge: '✓ Halal Export',
+    specs: 'Specs',
+    footerEyebrow: 'Direct Manufacturer & Global Supply',
+    footerTitle: 'Hulun Trade Co., Ltd. — Confectionery Export Division',
+    footerAddress: 'Yiwu International Trade City, Zhejiang, China • Tel/WhatsApp: +86 13967427888 • Email: Van001@huluntrade.com',
+    selectAll: 'Select All Listed',
+    savePdf: 'Save as PDF',
+    selectedText: 'Selected Products for Wholesale Quote',
+    clear: 'Clear',
+    whatsappBtn: 'WhatsApp Inquiry',
+  },
+  ar: {
+    filter: 'تصفية القائمة:',
+    allItems: (n: number) => `الكل (${n} صنف)`,
+    catShort: { marshmallow: 'مارشميلو', jelly: 'جيلي', hard_candy: 'مصاصات' },
+    searchPlaceholder: 'بحث سريع عن صنف أو رقم SKU...',
+    printPdf: 'طباعة / حفظ PDF',
+    printTitle: 'طباعة أو حفظ بصيغة PDF',
+    manifestBadge: 'قائمة التصدير والمواصفات الرسمية 2026',
+    heading: 'قائمة مواصفات منتجات حلويات هولون',
+    subheading:
+      'قائمة مفصلة بجميع الأصناف المصنعة في مصنع إيوو: المواصفات، الأوزان الصافية، خيارات التغليف، معتمدة حلال ومطابقة لمعايير سلامة الأغذية العالمية.',
+    originLabel: 'بلد المنشأ',
+    originValue: 'إيوو، تشجيانغ، الصين',
+    standardsLabel: 'المعايير',
+    skusAvailable: 'صنف متوفر',
+    netWeight: 'الوزن الصافي',
+    packaging: 'التغليف',
+    halalBadge: '✓ تصدير حلال',
+    specs: 'التفاصيل',
+    footerEyebrow: 'مصنع مباشر وتوريد عالمي',
+    footerTitle: 'شركة هولون للتجارة المحدودة — قسم تصدير الحلويات',
+    footerAddress: 'مدينة إيوو التجارية الدولية، تشجيانغ، الصين • هاتف/واتساب: +86 13967427888 • البريد: Van001@huluntrade.com',
+    selectAll: 'تحديد كل القائمة للطلب',
+    savePdf: 'حفظ بصيغة PDF',
+    selectedText: 'أصناف محددة لطلب التسعير',
+    clear: 'إلغاء',
+    whatsappBtn: 'إرسال إلى واتساب',
+  },
+  ru: {
+    filter: 'Фильтр:',
+    allItems: (n: number) => `Все (${n})`,
+    catShort: { marshmallow: 'Маршмеллоу', jelly: 'Мармелад', hard_candy: 'Леденцы' },
+    searchPlaceholder: 'Поиск по SKU или названию...',
+    printPdf: 'Печать PDF',
+    printTitle: 'Печать или сохранение в PDF',
+    manifestBadge: 'Официальный экспортный прайс-лист 2026',
+    heading: 'Каталог продукции Hulun Sweets',
+    subheading:
+      'Полный каталог напрямую с фабрики в Иу: характеристики, вес нетто, упаковка, сертификация Халяль и параметры контейнерных отгрузок.',
+    originLabel: 'Производство',
+    originValue: 'Иу, Чжэцзян, Китай',
+    standardsLabel: 'Стандарты',
+    skusAvailable: 'позиций доступно',
+    netWeight: 'Вес нетто',
+    packaging: 'Упаковка',
+    halalBadge: '✓ Халяль экспорт',
+    specs: 'Детали',
+    footerEyebrow: 'Прямой производитель и глобальные поставки',
+    footerTitle: 'Hulun Trade Co., Ltd. — Отдел экспорта кондитерских изделий',
+    footerAddress: 'Международный торговый город Иу, Чжэцзян, Китай • Тел/WhatsApp: +86 13967427888 • Email: Van001@huluntrade.com',
+    selectAll: 'Выбрать все позиции',
+    savePdf: 'Сохранить в PDF',
+    selectedText: 'выбрано для оптового запроса',
+    clear: 'Сбросить',
+    whatsappBtn: 'Запрос в WhatsApp',
+  },
+  fr: {
+    filter: 'Filtrer :',
+    allItems: (n: number) => `Tout (${n} réf.)`,
+    catShort: { marshmallow: 'Guimauve', jelly: 'Gélifiés', hard_candy: 'Sucettes' },
+    searchPlaceholder: 'Recherche rapide par SKU ou mot-clé...',
+    printPdf: 'Imprimer PDF',
+    printTitle: 'Imprimer ou enregistrer en PDF',
+    manifestBadge: 'Catalogue officiel d’exportation 2026',
+    heading: 'Liste des produits Hulun Sweets',
+    subheading:
+      'Fiche technique directe d’usine : spécifications détaillées, poids nets, formats d’emballage, certification Halal et paramètres d’expédition conteneur.',
+    originLabel: 'Origine usine',
+    originValue: 'Yiwu, Zhejiang, Chine',
+    standardsLabel: 'Normes',
+    skusAvailable: 'références disponibles',
+    netWeight: 'Poids net',
+    packaging: 'Emballage',
+    halalBadge: '✓ Export Halal',
+    specs: 'Détails',
+    footerEyebrow: 'Fabricant direct & approvisionnement mondial',
+    footerTitle: 'Hulun Trade Co., Ltd. — Division export confiserie',
+    footerAddress: 'Yiwu International Trade City, Zhejiang, Chine • Tél/WhatsApp : +86 13967427888 • Email : Van001@huluntrade.com',
+    selectAll: 'Tout sélectionner',
+    savePdf: 'Enregistrer en PDF',
+    selectedText: 'produits sélectionnés pour devis',
+    clear: 'Effacer',
+    whatsappBtn: 'Demande WhatsApp',
+  },
+} as const;
+
 export default function CatalogBook({ products, currentLang = 'en' }: CatalogBookProps) {
   const translatePath = useTranslatedPath(currentLang);
+  const copy = CATALOG_COPY[currentLang as keyof typeof CATALOG_COPY] || CATALOG_COPY.en;
 
   const [activeCategory, setActiveCategory] = useState<string>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -111,10 +227,8 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
         next[p.id] = true;
       });
     });
-    setSelectedIds(next);
+    setSelectedSKUs(next);
   };
-
-  const setSelectedIds = (obj: Record<string, boolean>) => setSelectedSKUs(obj);
 
   const handlePrint = () => {
     if (typeof window !== 'undefined') {
@@ -178,7 +292,7 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
           {/* Category Tabs */}
           <div className="flex items-center gap-2 overflow-x-auto py-1 scrollbar-none">
             <span className="text-[11px] font-black uppercase tracking-widest text-mocha/60 mr-2 rtl:mr-0 rtl:ml-2">
-              {currentLang === 'ar' ? 'تصفية القائمة:' : 'Filter:'}
+              {copy.filter}
             </span>
             <button
               onClick={() => setActiveCategory('all')}
@@ -188,7 +302,7 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
                   : 'bg-cream text-mocha hover:bg-strawberry/10 hover:text-strawberry'
               }`}
             >
-              {currentLang === 'ar' ? 'الكل (57 صنف)' : 'All 57 Items'}
+              {copy.allItems(products.length)}
             </button>
             {groups.map((g) => (
               <button
@@ -200,7 +314,7 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
                     : 'bg-cream text-mocha hover:bg-strawberry/10 hover:text-strawberry'
                 }`}
               >
-                <span>{g.id === 'marshmallow' ? (currentLang === 'ar' ? 'مارشميلو' : 'Marshmallow') : g.id === 'jelly' ? (currentLang === 'ar' ? 'جيلي' : 'Jelly') : (currentLang === 'ar' ? 'مصاصات' : 'Lollipops')}</span>
+                <span>{copy.catShort[g.id as keyof typeof copy.catShort] || g.name}</span>
                 <span className="text-[10px] opacity-60">({g.items.length})</span>
               </button>
             ))}
@@ -213,7 +327,7 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder={currentLang === 'ar' ? 'بحث سريع عن صنف أو رقم SKU...' : 'Quick SKU or keyword filter...'}
+                placeholder={copy.searchPlaceholder}
                 className="w-full pl-9 pr-8 rtl:pl-8 rtl:pr-9 py-2 bg-cream/70 rounded-full text-xs font-bold text-choco placeholder:text-mocha/50 border border-choco/10 focus:bg-white focus:ring-2 focus:ring-strawberry/30 outline-none"
               />
               <span className="absolute left-3 rtl:left-auto rtl:right-3 top-1/2 -translate-y-1/2 text-xs text-mocha/50">🔍</span>
@@ -230,10 +344,10 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
             <button
               onClick={handlePrint}
               className="flex items-center gap-1.5 px-4 py-2 rounded-full bg-cream hover:bg-white text-choco font-bold text-xs border border-choco/10 shadow-sm transition-all"
-              title="Print or Save PDF"
+              title={copy.printTitle}
             >
               <span>🖨️</span>
-              <span className="hidden md:inline">{currentLang === 'ar' ? 'طباعة / حفظ PDF' : 'Print PDF'}</span>
+              <span className="hidden md:inline">{copy.printPdf}</span>
             </button>
           </div>
         </div>
@@ -242,32 +356,30 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
       {/* ── MAIN PRODUCT LIST SHEET CONTAINER ── */}
       <div className="max-w-[1300px] mx-auto px-4 md:px-8 pt-8">
 
-        {/* ── HEADER MANIFEST (Clean B2B Header) ── */}
+        {/* ── HEADER MANIFEST ── */}
         <div className="bg-white rounded-3xl p-6 md:p-10 border border-choco/10 shadow-sm mb-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div>
             <div className="flex items-center gap-2 mb-2">
               <span className="w-2.5 h-2.5 rounded-full bg-strawberry" />
               <span className="font-mono text-xs font-black tracking-widest text-strawberry uppercase">
-                2026 Official Line Sheet & Export Manifest
+                {copy.manifestBadge}
               </span>
             </div>
             <h1 className="text-3xl md:text-4xl font-black font-display text-choco tracking-tight">
-              {currentLang === 'ar' ? 'قائمة مواصفات منتجات حلويات هولون' : 'Hulun Sweets Product Catalog List'}
+              {copy.heading}
             </h1>
             <p className="text-mocha text-sm font-medium mt-2 max-w-2xl">
-              {currentLang === 'ar'
-                ? 'قائمة مفصلة بجميع الأصناف المصنعة في مصنع إيوو: المواصفات، الأوزان الصافية، خيارات التغليف، معتمدة حلال ومطابقة لمعايير سلامة الأغذية العالمية.'
-                : 'Complete factory-direct confectionery line sheet. Detailed specifications, net weights, packaging formats, Halal certifications, and container shipping parameters.'}
+              {copy.subheading}
             </p>
           </div>
 
           <div className="flex md:flex-col items-center md:items-end justify-between gap-2 border-t md:border-t-0 md:border-l rtl:md:border-l-0 rtl:md:border-r border-choco/10 pt-4 md:pt-0 md:pl-8 rtl:md:pl-0 rtl:md:pr-8 flex-shrink-0">
             <div className="text-right rtl:text-left">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-mocha/60 block">Factory Origin</span>
-              <span className="text-sm font-black font-display text-choco">Yiwu, Zhejiang, China</span>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-mocha/60 block">{copy.originLabel}</span>
+              <span className="text-sm font-black font-display text-choco">{copy.originValue}</span>
             </div>
             <div className="text-right rtl:text-left">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-mocha/60 block">Standards</span>
+              <span className="text-[11px] font-bold uppercase tracking-wider text-mocha/60 block">{copy.standardsLabel}</span>
               <span className="text-sm font-black font-display text-emerald-600">Halal / HACCP / OEM</span>
             </div>
           </div>
@@ -291,7 +403,7 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
                   </span>
                 </div>
                 <div className="text-xs font-bold text-strawberry">
-                  {group.items.length} {currentLang === 'ar' ? 'صنف متوفر' : 'SKUs Available'}
+                  {group.items.length} {copy.skusAvailable}
                 </div>
               </div>
 
@@ -309,7 +421,6 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
                     >
                       {/* Left: Checkbox + Number + Thumbnail + Info */}
                       <div className="flex items-center gap-4 flex-1">
-                        {/* Checkbox */}
                         <div
                           className="no-print flex-shrink-0"
                           onClick={(e) => e.stopPropagation()}
@@ -322,12 +433,10 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
                           />
                         </div>
 
-                        {/* Line Number */}
                         <span className="font-mono text-xs font-bold text-mocha/40 w-6 text-center flex-shrink-0">
                           {String(idx + 1).padStart(2, '0')}
                         </span>
 
-                        {/* Crisp Thumbnail Image */}
                         <div className="w-16 h-16 sm:w-20 sm:h-20 bg-cream/70 rounded-2xl p-2 flex items-center justify-center flex-shrink-0 border border-choco/5 overflow-hidden">
                           <img
                             src={item.image}
@@ -337,7 +446,6 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
                           />
                         </div>
 
-                        {/* Title, SKU & Description */}
                         <div className="flex-1 min-w-0">
                           <div className="flex flex-wrap items-center gap-2 mb-1">
                             <span className="font-mono text-xs font-black text-strawberry bg-strawberry/10 px-2 py-0.5 rounded">
@@ -359,40 +467,36 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
 
                       {/* Middle / Right: Parameters and Action */}
                       <div className="flex items-center justify-between sm:justify-end gap-6 sm:gap-8 border-t sm:border-t-0 border-choco/5 pt-3 sm:pt-0">
-                        {/* Net Weight */}
                         <div className="text-left rtl:text-right min-w-[70px]">
                           <span className="text-[10px] font-bold uppercase tracking-wider text-mocha/50 block">
-                            Net Weight
+                            {copy.netWeight}
                           </span>
                           <span className="text-sm font-black font-display text-choco">
                             {item.weight || '35g'}
                           </span>
                         </div>
 
-                        {/* Packaging format */}
                         <div className="text-left rtl:text-right min-w-[110px] hidden md:block">
                           <span className="text-[10px] font-bold uppercase tracking-wider text-mocha/50 block">
-                            Packaging
+                            {copy.packaging}
                           </span>
                           <span className="text-xs font-bold text-mocha truncate block">
                             {item.packaging || 'Standard Bag'}
                           </span>
                         </div>
 
-                        {/* Certification Pill */}
                         <div className="hidden lg:block">
                           <span className="px-2.5 py-1 rounded-md text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 whitespace-nowrap">
-                            ✓ Halal Export
+                            {copy.halalBadge}
                           </span>
                         </div>
 
-                        {/* Details Link */}
                         <div className="flex-shrink-0" onClick={(e) => e.stopPropagation()}>
                           <a
                             href={translatePath(`/product/${item.id}`)}
                             className="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-cream hover:bg-strawberry hover:text-white text-choco font-bold text-xs transition-colors"
                           >
-                            <span>{currentLang === 'ar' ? 'التفاصيل' : 'Specs'}</span>
+                            <span>{copy.specs}</span>
                             <span className="rtl:rotate-180">→</span>
                           </a>
                         </div>
@@ -409,13 +513,13 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
         <div className="mt-16 bg-white rounded-3xl p-8 border border-choco/10 text-center flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="text-left rtl:text-right">
             <span className="text-xs font-bold text-strawberry uppercase tracking-wider block mb-1">
-              Direct Manufacturer & Global Supply
+              {copy.footerEyebrow}
             </span>
             <h3 className="text-lg font-black font-display text-choco">
-              Hulun Trade Co., Ltd. — Confectionery Export Division
+              {copy.footerTitle}
             </h3>
             <p className="text-xs text-mocha mt-1">
-              Yiwu International Trade City, Zhejiang, China • Tel/WhatsApp: +86 13967427888 • Email: Van001@huluntrade.com
+              {copy.footerAddress}
             </p>
           </div>
 
@@ -424,13 +528,13 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
               onClick={selectAll}
               className="px-5 py-2.5 rounded-full bg-cream hover:bg-choco hover:text-white text-choco font-bold text-xs transition-colors border border-choco/10"
             >
-              {currentLang === 'ar' ? 'تحديد كل القائمة للطلب' : 'Select All Listed'}
+              {copy.selectAll}
             </button>
             <button
               onClick={handlePrint}
               className="px-5 py-2.5 rounded-full bg-strawberry text-white font-bold text-xs shadow-md shadow-strawberry/25 hover:bg-rose-500 transition-colors"
             >
-              {currentLang === 'ar' ? 'حفظ بصيغة PDF' : 'Save as PDF'}
+              {copy.savePdf}
             </button>
           </div>
         </div>
@@ -452,7 +556,7 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
                 {selectedCount}
               </div>
               <div className="text-xs sm:text-sm font-bold text-choco">
-                <span>{selectedCount} {currentLang === 'ar' ? 'أصناف محددة لطلب التسعير' : 'Selected Products for Wholesale Quote'}</span>
+                <span>{selectedCount} {copy.selectedText}</span>
               </div>
             </div>
 
@@ -461,7 +565,7 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
                 onClick={() => setSelectedSKUs({})}
                 className="px-3.5 py-2 rounded-full text-xs font-bold text-mocha hover:text-rose-500 transition-colors"
               >
-                {currentLang === 'ar' ? 'إلغاء' : 'Clear'}
+                {copy.clear}
               </button>
 
               <a
@@ -472,7 +576,7 @@ export default function CatalogBook({ products, currentLang = 'en' }: CatalogBoo
                 className="flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-black font-display text-xs tracking-wide shadow-md hover:scale-105 transition-transform"
               >
                 <span>💬</span>
-                <span>{currentLang === 'ar' ? 'إرسال إلى واتساب' : 'WhatsApp Inquiry'}</span>
+                <span>{copy.whatsappBtn}</span>
               </a>
             </div>
           </motion.div>

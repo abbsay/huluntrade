@@ -7,7 +7,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-001",
-    "image": "/images/products/hl-marsh-001.png",
+    "image": "/images/products/hl-marsh-001.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -22,7 +22,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-002",
-    "image": "/images/products/hl-marsh-002.png",
+    "image": "/images/products/hl-marsh-002.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -37,7 +37,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-003",
-    "image": "/images/products/hl-marsh-003.jpg",
+    "image": "/images/products/hl-marsh-003.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -52,7 +52,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-004",
-    "image": "/images/products/hl-marsh-004.jpg",
+    "image": "/images/products/hl-marsh-004.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -67,7 +67,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-005",
-    "image": "/images/products/hl-marsh-005.jpg",
+    "image": "/images/products/hl-marsh-005.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -82,7 +82,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-006",
-    "image": "/images/products/hl-marsh-006.jpg",
+    "image": "/images/products/hl-marsh-006.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -97,7 +97,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-007",
-    "image": "/images/products/hl-marsh-007.png",
+    "image": "/images/products/hl-marsh-007.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -112,7 +112,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-008",
-    "image": "/images/products/hl-marsh-008.png",
+    "image": "/images/products/hl-marsh-008.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -127,7 +127,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-009",
-    "image": "/images/products/hl-marsh-009.png",
+    "image": "/images/products/hl-marsh-009.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -142,7 +142,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-010",
-    "image": "/images/products/hl-marsh-010.jpg",
+    "image": "/images/products/hl-marsh-010.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -157,7 +157,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-011",
-    "image": "/images/products/hl-marsh-011.jpg",
+    "image": "/images/products/hl-marsh-011.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -172,7 +172,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-012",
-    "image": "/images/products/hl-marsh-012.jpg",
+    "image": "/images/products/hl-marsh-012.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -187,7 +187,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-013",
-    "image": "/images/products/hl-marsh-013.jpg",
+    "image": "/images/products/hl-marsh-013.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -202,7 +202,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-014",
-    "image": "/images/products/hl-marsh-014.jpg",
+    "image": "/images/products/hl-marsh-014.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -217,7 +217,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-015",
-    "image": "/images/products/hl-marsh-015.jpg",
+    "image": "/images/products/hl-marsh-015.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -232,7 +232,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-016",
-    "image": "/images/products/hl-marsh-016.jpg",
+    "image": "/images/products/hl-marsh-016.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -247,7 +247,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-017",
-    "image": "/images/products/hl-marsh-017.jpg",
+    "image": "/images/products/hl-marsh-017.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -262,7 +262,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-018",
-    "image": "/images/products/hl-marsh-018.jpg",
+    "image": "/images/products/hl-marsh-018.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -277,7 +277,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-019",
-    "image": "/images/products/hl-marsh-019.jpg",
+    "image": "/images/products/hl-marsh-019.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -292,7 +292,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-020",
-    "image": "/images/products/hl-marsh-020.jpg",
+    "image": "/images/products/hl-marsh-020.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -307,7 +307,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-021",
-    "image": "/images/products/hl-marsh-021.jpg",
+    "image": "/images/products/hl-marsh-021.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -322,7 +322,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-022",
-    "image": "/images/products/hl-marsh-022.jpg",
+    "image": "/images/products/hl-marsh-022.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -337,7 +337,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-023",
-    "image": "/images/products/hl-marsh-023.jpg",
+    "image": "/images/products/hl-marsh-023.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -352,7 +352,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-024",
-    "image": "/images/products/hl-marsh-024.jpg",
+    "image": "/images/products/hl-marsh-024.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -367,7 +367,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-025",
-    "image": "/images/products/hl-marsh-025.jpg",
+    "image": "/images/products/hl-marsh-025.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -382,7 +382,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-026",
-    "image": "/images/products/hl-marsh-026.jpg",
+    "image": "/images/products/hl-marsh-026.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -397,7 +397,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-027",
-    "image": "/images/products/hl-marsh-027.jpg",
+    "image": "/images/products/hl-marsh-027.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -412,7 +412,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-028",
-    "image": "/images/products/hl-marsh-028.jpg",
+    "image": "/images/products/hl-marsh-028.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -427,7 +427,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-029",
-    "image": "/images/products/hl-marsh-029.jpg",
+    "image": "/images/products/hl-marsh-029.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -442,7 +442,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-030",
-    "image": "/images/products/hl-marsh-030.jpg",
+    "image": "/images/products/hl-marsh-030.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -457,7 +457,7 @@ export const mockProducts = [
     "categoryId": "marshmallow",
     "subcategoryId": "35g_marshmallow",
     "name": "HL-MARSH-031",
-    "image": "/images/products/hl-marsh-031.jpg",
+    "image": "/images/products/hl-marsh-031.webp",
     "description": "Sweet, soft, and fluffy marshmallow treat. Made with high-quality ingredients, featuring a cute design and a delightful vanilla taste.",
     "features": [
       "Soft & Fluffy Texture",
@@ -472,7 +472,7 @@ export const mockProducts = [
     "categoryId": "jelly",
     "subcategoryId": "50g_jelly",
     "name": "YT24051401",
-    "image": "/images/products/yt24051401.jpg",
+    "image": "/images/products/yt24051401.webp",
     "description": "Fun and chewy jelly candy bursting with delicious fruit flavor. A perfect sweet treat for parties and snacks.",
     "features": [
       "Chewy Texture",
@@ -487,7 +487,7 @@ export const mockProducts = [
     "categoryId": "jelly",
     "subcategoryId": "50g_jelly",
     "name": "YT24051502",
-    "image": "/images/products/yt24051502.jpg",
+    "image": "/images/products/yt24051502.webp",
     "description": "Fun and chewy jelly candy bursting with delicious fruit flavor. A perfect sweet treat for parties and snacks.",
     "features": [
       "Chewy Texture",
@@ -502,7 +502,7 @@ export const mockProducts = [
     "categoryId": "jelly",
     "subcategoryId": "50g_jelly",
     "name": "YT24051503",
-    "image": "/images/products/yt24051503.jpg",
+    "image": "/images/products/yt24051503.webp",
     "description": "Fun and chewy jelly candy bursting with delicious fruit flavor. A perfect sweet treat for parties and snacks.",
     "features": [
       "Chewy Texture",
@@ -517,7 +517,7 @@ export const mockProducts = [
     "categoryId": "jelly",
     "subcategoryId": "50g_jelly",
     "name": "YT24051501",
-    "image": "/images/products/yt24051501.jpg",
+    "image": "/images/products/yt24051501.webp",
     "description": "Fun and chewy jelly candy bursting with delicious fruit flavor. A perfect sweet treat for parties and snacks.",
     "features": [
       "Chewy Texture",
@@ -532,7 +532,7 @@ export const mockProducts = [
     "categoryId": "jelly",
     "subcategoryId": "48g_jelly",
     "name": "HL-JELLY-005",
-    "image": "/images/products/hl-jelly-005.jpg",
+    "image": "/images/products/hl-jelly-005.webp",
     "description": "Fun and chewy jelly candy bursting with delicious fruit flavor. A perfect sweet treat for parties and snacks.",
     "features": [
       "Chewy Texture",
@@ -547,7 +547,7 @@ export const mockProducts = [
     "categoryId": "jelly",
     "subcategoryId": "48g_jelly",
     "name": "YT24051402",
-    "image": "/images/products/yt24051402.jpg",
+    "image": "/images/products/yt24051402.webp",
     "description": "Fun and chewy jelly candy bursting with delicious fruit flavor. A perfect sweet treat for parties and snacks.",
     "features": [
       "Chewy Texture",
@@ -562,7 +562,7 @@ export const mockProducts = [
     "categoryId": "jelly",
     "subcategoryId": "8g_jelly",
     "name": "HL-JELLY-007",
-    "image": "/images/products/hl-jelly-007.jpg",
+    "image": "/images/products/hl-jelly-007.webp",
     "description": "Fun and chewy jelly candy bursting with delicious fruit flavor. A perfect sweet treat for parties and snacks.",
     "features": [
       "Chewy Texture",
@@ -577,7 +577,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "35g_bear_candy",
     "name": "HL24050701",
-    "image": "/images/products/hl24050701.jpg",
+    "image": "/images/products/hl24050701.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -592,7 +592,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042929",
-    "image": "/images/products/bbw24042929.jpg",
+    "image": "/images/products/bbw24042929.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -607,7 +607,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042932",
-    "image": "/images/products/bbw24042932.jpg",
+    "image": "/images/products/bbw24042932.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -622,7 +622,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042928",
-    "image": "/images/products/bbw24042928.jpg",
+    "image": "/images/products/bbw24042928.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -637,7 +637,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042931",
-    "image": "/images/products/bbw24042931.jpg",
+    "image": "/images/products/bbw24042931.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -652,7 +652,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042927",
-    "image": "/images/products/bbw24042927.jpg",
+    "image": "/images/products/bbw24042927.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -667,7 +667,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24043001",
-    "image": "/images/products/bbw24043001.jpg",
+    "image": "/images/products/bbw24043001.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -682,7 +682,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042925",
-    "image": "/images/products/bbw24042925.jpg",
+    "image": "/images/products/bbw24042925.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -697,7 +697,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042924",
-    "image": "/images/products/bbw24042924.jpg",
+    "image": "/images/products/bbw24042924.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -712,7 +712,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24050902",
-    "image": "/images/products/bbw24050902.jpg",
+    "image": "/images/products/bbw24050902.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -727,7 +727,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042926",
-    "image": "/images/products/bbw24042926.jpg",
+    "image": "/images/products/bbw24042926.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -742,7 +742,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042933",
-    "image": "/images/products/bbw24042933.jpg",
+    "image": "/images/products/bbw24042933.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -757,7 +757,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042934",
-    "image": "/images/products/bbw24042934.jpg",
+    "image": "/images/products/bbw24042934.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -772,7 +772,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042919",
-    "image": "/images/products/bbw24042919.jpg",
+    "image": "/images/products/bbw24042919.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -787,7 +787,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042918",
-    "image": "/images/products/bbw24042918.jpg",
+    "image": "/images/products/bbw24042918.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -802,7 +802,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042917",
-    "image": "/images/products/bbw24042917.jpg",
+    "image": "/images/products/bbw24042917.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -817,7 +817,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042923",
-    "image": "/images/products/bbw24042923.jpg",
+    "image": "/images/products/bbw24042923.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -832,7 +832,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "15g_lollipop",
     "name": "BBW24042912",
-    "image": "/images/products/bbw24042912.jpg",
+    "image": "/images/products/bbw24042912.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",
@@ -847,7 +847,7 @@ export const mockProducts = [
     "categoryId": "hard_candy",
     "subcategoryId": "35g_bear_candy",
     "name": "HL24042501",
-    "image": "/images/products/hl24042501.jpg",
+    "image": "/images/products/hl24042501.webp",
     "description": "Charming hard candy with long-lasting sweetness and a delightful fruity flavor. Individually wrapped for freshness.",
     "features": [
       "Long Lasting Flavor",

@@ -1,19 +1,51 @@
 import { motion } from 'framer-motion'
 import { useTranslations, useTranslatedPath } from '../../i18n'
 
+const FOOTER_COPY = {
+  en: {
+    brandIntro: 'Making the world a little sweeter, one candy at a time.',
+    location: 'Yiwu, Zhejiang, China.',
+    locatedIn: 'Located in the heart of',
+    talkTitle: "Let's Talk Sweet!",
+    openForm: 'Open Contact Form 🚀',
+  },
+  ar: {
+    brandIntro: 'نجعل العالم أكثر حلاوة، قطعة حلوى تلو الأخرى.',
+    location: 'إيوو، تشجيانغ، الصين.',
+    locatedIn: 'مقرنا في قلب',
+    talkTitle: 'لنتحدث عن الحلويات!',
+    openForm: 'فتح نموذج التواصل 🚀',
+  },
+  ru: {
+    brandIntro: 'Делаем мир чуточку слаще — конфетка за конфеткой.',
+    location: 'Иу, Чжэцзян, Китай.',
+    locatedIn: 'Мы находимся в самом сердце города',
+    talkTitle: 'Обсудим сладкий бизнес!',
+    openForm: 'Открыть форму связи 🚀',
+  },
+  fr: {
+    brandIntro: 'Rendre le monde un peu plus doux, bonbon après bonbon.',
+    location: 'Yiwu, Zhejiang, Chine.',
+    locatedIn: 'Basés au cœur de',
+    talkTitle: 'Parlons douceurs !',
+    openForm: 'Ouvrir le formulaire 🚀',
+  },
+} as const;
+
 export function Footer({ currentLang = 'en' }: { currentLang?: string }) {
   const t = useTranslations(currentLang);
   const translatePath = useTranslatedPath(currentLang);
+  const copy = FOOTER_COPY[currentLang as keyof typeof FOOTER_COPY] || FOOTER_COPY.en;
 
   return (
     <footer className="relative bg-white pt-20 pb-10 mt-0 z-10 overflow-hidden font-sans border-t-[8px] border-cream">
 
-      {/* Playful Top Decoration (Optional abstract blob bleeding into footer) */}
+      {/* Playful Top Decoration */}
       <div className="absolute -top-32 -right-32 w-64 h-64 bg-pink-100 rounded-full mix-blend-multiply opacity-50 blur-[50px] z-0 pointer-events-none"></div>
 
       <div className="max-w-[1200px] mx-auto px-6 lg:px-12 relative z-10">
 
-        {/* Adorable 2-Column Layout */}
+        {/* 2-Column Layout */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 mb-16">
 
           {/* Left: Address / Brand */}
@@ -29,8 +61,8 @@ export function Footer({ currentLang = 'en' }: { currentLang?: string }) {
             </div>
             <h3 className="text-2xl font-black font-display text-choco tracking-tight mb-2">Hulun Sweets</h3>
             <p className="text-mocha font-medium text-lg leading-relaxed mb-6">
-              Making the world a little sweeter, one candy at a time.<br/>
-              Located in the heart of <strong>Yiwu, Zhejiang, China.</strong>
+              {copy.brandIntro}<br/>
+              {copy.locatedIn} <strong>{copy.location}</strong>
             </p>
             <motion.a
               href="https://maps.google.com/?q=Yiwu,Zhejiang,China"
@@ -55,20 +87,20 @@ export function Footer({ currentLang = 'en' }: { currentLang?: string }) {
             <div className="w-16 h-16 mb-4 group-hover:scale-110 group-hover:rotate-12 transition-transform duration-500 origin-bottom-right filter drop-shadow-md">
               <img src="/images/categories/minimal_toy.svg" className="w-full h-full object-contain" alt="Contact Us" />
             </div>
-            <h3 className="text-2xl font-black font-display text-choco tracking-tight mb-4">Let's Talk Sweet!</h3>
+            <h3 className="text-2xl font-black font-display text-choco tracking-tight mb-4">{copy.talkTitle}</h3>
 
             <div className="space-y-4 text-lg font-medium text-mocha/80">
               <div className="flex items-center gap-3">
-                <img src="/images/categories/minimal_jelly.svg" className="w-7 h-7 mr-2 object-contain drop-shadow-sm flex-shrink-0" alt="Phone" />
-                <a href="tel:+8613967427888" className="hover:text-strawberry transition-colors">+86 13967427888 / 17758069907</a>
+                <img src="/images/categories/minimal_jelly.svg" className="w-7 h-7 object-contain drop-shadow-sm flex-shrink-0" alt="Phone" />
+                <a href="tel:+8613967427888" className="hover:text-strawberry transition-colors" dir="ltr">+86 13967427888 / 17758069907</a>
               </div>
               <div className="flex items-center gap-3">
-                <img src="/images/categories/minimal_hard_candy.svg" className="w-7 h-7 mr-2 object-contain drop-shadow-sm flex-shrink-0" alt="Email" />
+                <img src="/images/categories/minimal_hard_candy.svg" className="w-7 h-7 object-contain drop-shadow-sm flex-shrink-0" alt="Email" />
                 <a href="mailto:Van001@huluntrade.com" className="hover:text-strawberry transition-colors border-b-2 border-transparent hover:border-strawberry/30 pb-0.5">Van001@huluntrade.com</a>
               </div>
               <div className="flex items-center gap-3 pt-2">
                 <a href={translatePath('/contact')} className="text-sm font-bold text-choco bg-white px-5 py-2.5 rounded-full border border-choco/10 shadow-sm hover:border-choco/30 transition-colors">
-                  Open Contact Form 🚀
+                  {copy.openForm}
                 </a>
               </div>
             </div>
@@ -76,7 +108,7 @@ export function Footer({ currentLang = 'en' }: { currentLang?: string }) {
 
         </div>
 
-        {/* Bottom Copyright & Playful Emojis */}
+        {/* Bottom Copyright */}
         <motion.div
           className="border-t-[3px] border-dashed border-choco/10 pt-8 flex flex-col md:flex-row justify-center items-center text-[13px] text-mocha font-bold tracking-widest uppercase gap-4"
           initial={{ opacity: 0 }}

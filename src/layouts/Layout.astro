@@ -20,7 +20,9 @@ const {
 } = Astro.props;
 
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://huluntrade.com';
-const canonicalURL = new URL(Astro.url.pathname, siteUrl);
+const ensureTrailingSlash = (p: string) => (p.endsWith('/') ? p : `${p}/`);
+const canonicalURL = new URL(ensureTrailingSlash(Astro.url.pathname), siteUrl);
+const ogImageURL = new URL(image, siteUrl).toString();
 
 // Calculate base route path without locale prefix for hreflang
 const pathname = Astro.url.pathname;
@@ -32,8 +34,8 @@ if (segments.length > 0 && (SUPPORTED_LANGS as readonly string[]).includes(segme
 }
 
 const getLocaleUrl = (l: string) => {
-  const cleanBase = basePath === '/' ? '' : basePath;
-  return l === DEFAULT_LANG ? `${siteUrl}${cleanBase || '/'}` : `${siteUrl}/${l}${cleanBase}`;
+  const cleanBase = basePath === '/' ? '/' : ensureTrailingSlash(basePath);
+  return l === DEFAULT_LANG ? `${siteUrl}${cleanBase}` : `${siteUrl}/${l}${cleanBase}`;
 };
 
 const orgSchema = {
@@ -83,14 +85,14 @@ const orgSchema = {
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={image} />
+    <meta property="og:image" content={ogImageURL} />
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:url" content={canonicalURL} />
     <meta property="twitter:title" content={title} />
     <meta property="twitter:description" content={description} />
-    <meta property="twitter:image" content={image} />
+    <meta property="twitter:image" content={ogImageURL} />
 
     <!-- Schema.org Organization JSON-LD -->
     <script type="application/ld+json" is:inline set:html={JSON.stringify(orgSchema)} />

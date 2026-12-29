@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import ProductDetailContent from '../ProductDetailContent';
+import { CATEGORIES_I18N } from '../../data/categories';
 
 interface Props {
   product: any;
@@ -9,40 +10,18 @@ interface Props {
 
 const { product, lang = 'en' } = Astro.props;
 
-const CATEGORY_NAMES: Record<string, Record<string, string>> = {
-  en: {
-    marshmallow: 'Marshmallow',
-    jelly: 'Jelly Candy',
-    hard_candy: 'Hard Candy',
-    candy_toy: 'Candy Toy',
-  },
-  ar: {
-    marshmallow: 'مارشميلو',
-    jelly: 'حلوى الجيلي',
-    hard_candy: 'حلوى صلبة',
-    candy_toy: 'ألعاب الحلوى',
-  },
-  ru: {
-    marshmallow: 'Маршмеллоу',
-    jelly: 'Желейные конфеты',
-    hard_candy: 'Карамель и леденцы',
-    candy_toy: 'Конфеты-игрушки',
-  },
-  fr: {
-    marshmallow: 'Guimauve',
-    jelly: 'Bonbon Gélifié',
-    hard_candy: 'Bonbon Dur',
-    candy_toy: 'Jouet Sucré',
-  },
-};
-
-const catName = CATEGORY_NAMES[lang]?.[product.categoryId] || product.categoryId;
+const siteUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://huluntrade.com';
+const productImageUrl = new URL(product.image, siteUrl).toString();
+const catName =
+  CATEGORIES_I18N[lang]?.[product.categoryId]?.name ||
+  CATEGORIES_I18N.en[product.categoryId]?.name ||
+  product.categoryId;
 
 const productSchema = {
   "@context": "https://schema.org",
   "@type": "Product",
   "name": product.name,
-  "image": product.image,
+  "image": productImageUrl,
   "description": product.description || `Wholesale ${product.name} confectionery by Hulun Sweets. Export-ready, Halal certified.`,
   "sku": product.id,
   "category": catName,

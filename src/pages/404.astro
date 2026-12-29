@@ -1,0 +1,81 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { LOCALES } from '../i18n/config';
+
+const copy = {
+  en: LOCALES.en.not_found,
+  ar: LOCALES.ar.not_found,
+  ru: LOCALES.ru.not_found,
+  fr: LOCALES.fr.not_found,
+};
+---
+
+<Layout
+  title="404 — Page Not Found | Hulun Sweets"
+  description={copy.en.description}
+  lang="en"
+>
+  <section class="min-h-[80vh] bg-cream flex items-center justify-center px-6 pt-36 pb-24">
+    <div class="max-w-xl w-full bg-white rounded-[3rem] p-10 md:p-14 text-center shadow-[0_20px_40px_-15px_rgba(61,44,35,0.08)] border border-choco/5">
+      <div class="w-24 h-24 mx-auto mb-6">
+        <img
+          src="/images/categories/minimal_marshmallow.svg"
+          alt="Hulun Sweets"
+          class="w-full h-full object-contain filter drop-shadow-md"
+        />
+      </div>
+      <p class="text-sm font-black font-mono tracking-widest uppercase text-strawberry mb-3">
+        404
+      </p>
+      <h1 id="nf-title" class="text-3xl md:text-4xl font-black font-display text-choco tracking-tight mb-4">
+        {copy.en.title}
+      </h1>
+      <p id="nf-desc" class="text-mocha text-base md:text-lg font-medium leading-relaxed mb-10">
+        {copy.en.description}
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a
+          id="nf-home"
+          href="/"
+          class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-strawberry hover:bg-rose-500 text-white font-black font-display text-sm tracking-wide shadow-lg shadow-strawberry/25 transition-colors"
+        >
+          {copy.en.go_home}
+        </a>
+        <a
+          id="nf-products"
+          href="/products/"
+          class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-cream hover:bg-choco hover:text-white text-choco font-bold text-sm border border-choco/10 transition-colors"
+        >
+          {copy.en.browse_products}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline define:vars={{ copy }}>
+    const seg = window.location.pathname.split('/').filter(Boolean)[0];
+    if (seg && seg in copy && seg !== 'en') {
+      const c = copy[seg];
+      const title = document.getElementById('nf-title');
+      const desc = document.getElementById('nf-desc');
+      const home = document.getElementById('nf-home');
+      const products = document.getElementById('nf-products');
+      if (title) title.textContent = c.title;
+      if (desc) desc.textContent = c.description;
+      if (home) {
+        home.textContent = c.go_home;
+        home.setAttribute('href', `/${seg}/`);
+      }
+      if (products) {
+        products.textContent = c.browse_products;
+        products.setAttribute('href', `/${seg}/products/`);
+      }
+      if (seg === 'ar') {
+        document.documentElement.setAttribute('dir', 'rtl');
+        document.documentElement.setAttribute('lang', 'ar');
+      } else {
+        document.documentElement.setAttribute('lang', seg);
+      }
+    }
+  </script>
+</Layout>

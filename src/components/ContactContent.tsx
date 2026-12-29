@@ -80,7 +80,7 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.SyntheticEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!agreed || status === 'loading') return;
 
@@ -88,6 +88,21 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
     setErrorMessage('');
 
     try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(form),
+      });
+
+      const contentType = response.headers.get('content-type') || '';
+      const data = contentType.includes('application/json')
+        ? ((await response.json()) as { error?: string; success?: boolean })
+        : {};
+
+      if (!response.ok || data.success === false) {
+        throw new Error(data.error || t('contact.error', 'Failed to send message. Please try again later.'));
+      }
+
       if (typeof window !== 'undefined') {
         confetti({
           particleCount: 100,
@@ -98,15 +113,18 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
       setStatus('success');
       setForm({ name: '', email: '', phone: '', message: '' });
       setAgreed(false);
-    } catch {
+    } catch (err) {
       setStatus('error');
-      setErrorMessage(t('contact.error', 'An error occurred. Please try again.'));
+      setErrorMessage(
+        err instanceof Error && err.message
+          ? err.message
+          : t('contact.error', 'Failed to send message. Please try again later.')
+      );
     }
   };
 
   const infoItems = [
     {
-      gradient: 'from-pink-400 to-rose-400',
       icon: (
         <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
           <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -117,13 +135,12 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
       body: <p className="text-mocha">{currentLang === 'ar' ? 'إيوو، تشجيانغ، الصين' : currentLang === 'ru' ? 'Иу, Чжэцзян, Китай' : currentLang === 'fr' ? 'Yiwu, Zhejiang, Chine' : 'Yiwu, Zhejiang, China'}</p>,
     },
     {
-      gradient: 'from-blue-400 to-indigo-500',
       icon: (
         <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
           <path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
         </svg>
       ),
-      title: currentLang === 'ar' ? 'الهاتف وواتساب' : currentLang === 'ru' ? 'Телефон и WeChat' : currentLang === 'fr' ? 'Téléphone & WhatsApp' : 'Phone & WhatsApp',
+      title: t('contact.mobile_title', 'Phone & WhatsApp'),
       body: (
         <div className="mt-1 space-y-1">
           <p className="bg-white/60 inline-block px-3 py-1 rounded-md text-choco font-mono text-sm border border-black/10">
@@ -134,7 +151,6 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
       ),
     },
     {
-      gradient: 'from-purple-400 to-fuchsia-500',
       icon: (
         <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
           <path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -262,7 +278,7 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
                 <form onSubmit={handleSubmit} className="space-y-6">
                   <div>
                     <label className="block text-xs font-black uppercase tracking-wider text-mocha mb-2">
-                      {currentLang === 'ar' ? 'الاسم الكامل' : currentLang === 'ru' ? 'Ваше имя' : currentLang === 'fr' ? 'Nom complet' : 'Full Name'}
+                      {t('contact.name', 'Full Name')}
                     </label>
                     <input
                       type="text"
@@ -270,7 +286,7 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
                       required
                       value={form.name}
                       onChange={handleChange}
-                      placeholder={currentLang === 'ar' ? 'مثال: محمد' : 'e.g. Candy Lover'}
+                      placeholder={currentLang === 'ar' ? 'مثال: محمد' : currentLang === 'ru' ? 'Например: Алексей' : currentLang === 'fr' ? 'ex. Jean Dupont' : 'e.g. Alex Morgan'}
                       className="w-full px-5 py-4 bg-cream/50 rounded-2xl border border-choco/5 focus:bg-white focus:ring-2 focus:ring-strawberry/30 outline-none transition-all text-choco font-medium text-base"
                     />
                   </div>
@@ -278,7 +294,7 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                     <div>
                       <label className="block text-xs font-black uppercase tracking-wider text-mocha mb-2">
-                        {currentLang === 'ar' ? 'البريد الإلكتروني' : currentLang === 'ru' ? 'Электронная почта' : currentLang === 'fr' ? 'E-mail' : 'Email'}
+                        {t('contact.email', 'Email')}
                       </label>
                       <input
                         type="email"
@@ -286,7 +302,7 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
                         required
                         value={form.email}
                         onChange={handleChange}
-                        placeholder="van@huluntrade.com"
+                        placeholder="name@company.com"
                         className="w-full px-5 py-4 bg-cream/50 rounded-2xl border border-choco/5 focus:bg-white focus:ring-2 focus:ring-strawberry/30 outline-none transition-all text-choco font-medium text-base"
                       />
                     </div>
@@ -307,7 +323,7 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
 
                   <div>
                     <label className="block text-xs font-black uppercase tracking-wider text-mocha mb-2">
-                      {currentLang === 'ar' ? 'رسالتك أو استفسارك' : currentLang === 'ru' ? 'Ваше сообщение' : currentLang === 'fr' ? 'Votre message' : 'Your Message'}
+                      {t('contact.message', 'Your Message')}
                     </label>
                     <textarea
                       name="message"
@@ -315,7 +331,15 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
                       rows={5}
                       value={form.message}
                       onChange={handleChange}
-                      placeholder={currentLang === 'ar' ? 'اكتب تفاصيل طلبك أو المنتجات التي ترغب بالاستفسار عنها...' : 'Tell us about your candy distribution or OEM inquiries...'}
+                      placeholder={
+                        currentLang === 'ar'
+                          ? 'اكتب تفاصيل طلبك أو المنتجات التي ترغب بالاستفسار عنها...'
+                          : currentLang === 'ru'
+                            ? 'Расскажите о вашем оптовом заказе, OEM-требованиях или нужных образцах...'
+                            : currentLang === 'fr'
+                              ? 'Précisez votre demande de distribution, OEM ou d’échantillons...'
+                              : 'Tell us about your candy distribution or OEM inquiries...'
+                      }
                       className="w-full px-5 py-4 bg-cream/50 rounded-2xl border border-choco/5 focus:bg-white focus:ring-2 focus:ring-strawberry/30 outline-none transition-all text-choco font-medium text-base resize-none"
                     />
                   </div>
@@ -329,10 +353,7 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
                       className="w-5 h-5 rounded-md accent-strawberry cursor-pointer"
                     />
                     <label htmlFor="agreed" className="text-xs text-mocha font-medium cursor-pointer">
-                      {currentLang === 'ar' ? 'أوافق على سياسة الخصوصية والتواصل التجاري.' :
-                       currentLang === 'ru' ? 'Я согласен с обработкой контактных данных.' :
-                       currentLang === 'fr' ? 'J’accepte la politique de confidentialité.' :
-                       'I agree to the privacy policy and commercial communication.'}
+                      {t('contact.privacy_agree', 'I agree to the privacy policy and commercial communication.')}
                     </label>
                   </div>
 
@@ -354,7 +375,7 @@ export default function ContactContent({ currentLang = 'en' }: ContactContentPro
                     }`}
                   >
                     {status === 'loading'
-                      ? (currentLang === 'ar' ? 'جاري الإرسال...' : 'Sending...')
+                      ? t('contact.sending', 'Sending...')
                       : (currentLang === 'ar' ? 'إرسال الرسالة ←' : currentLang === 'ru' ? 'Отправить сообщение →' : currentLang === 'fr' ? 'Envoyer le message →' : 'Send Message →')}
                   </motion.button>
                 </form>

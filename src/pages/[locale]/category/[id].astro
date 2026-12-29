@@ -1,42 +1,13 @@
 ---
 import CategoryPage from '../../../components/pages/CategoryPage.astro';
 import { mockProducts } from '../../../data/mockProducts';
+import { getCategoriesWithLocale } from '../../../data/categories';
 
 export function getStaticPaths() {
   const locales = ['ar', 'ru', 'fr'];
-  const categories = [
-    {
-      id: 'marshmallow',
-      name: 'Marshmallow',
-      title: 'Delicious Marshmallows — Hulun Sweets',
-      desc: 'Discover our soft, fluffy, and cloud-like marshmallows. Fun shapes, fruity swirl twists, and creative themes exported globally.',
-      img: '/images/categories/minimal_marshmallow.svg'
-    },
-    {
-      id: 'jelly',
-      name: 'Jelly Candy',
-      title: 'Juicy Jelly Candies — Hulun Sweets',
-      desc: 'Explore our collection of juicy and chewy jelly gummies. Packed with fruit flavors and crystal clarity.',
-      img: '/images/categories/minimal_jelly.svg'
-    },
-    {
-      id: 'hard_candy',
-      name: 'Hard Candy & Lollipops',
-      title: 'Hard Candies & Lollipops — Hulun Sweets',
-      desc: 'Classic handmade hard candies, artistic crystal swirls, and colorful lollipops made for enduring sweet joy.',
-      img: '/images/categories/minimal_hard_candy.svg'
-    },
-    {
-      id: 'candy_toy',
-      name: 'Candy Toys & Novelty',
-      title: 'Playful Candy Toys — Hulun Sweets',
-      desc: 'Creative interactive candy toys combining tasty sweets with hours of engaging play for kids.',
-      img: '/images/categories/minimal_toy.svg'
-    },
-  ];
 
   return locales.flatMap((locale) =>
-    categories.map((cat) => ({
+    getCategoriesWithLocale(locale).map((cat) => ({
       params: { locale, id: cat.id },
       props: {
         category: cat,
